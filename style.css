@@ -1,0 +1,81 @@
+:root {
+    line-height: 1;
+    font-family: sans-serif;
+    background-color: var(--background);
+    color: var(--text-color);
+    /* 變數 */
+    --primary-color: cornflowerblue;
+    --primary-text-color: steelblue;
+    --secondary-color: lightgreen;
+    --secondary-text-color: green;
+    --background: black;
+    --text-color: white;
+    --text-size: 22px;
+    --normal-margin: 16px;
+    --normal-radius: 12px;
+    --normal-padding: 10px;
+    --image-radius: 6px;
+    --color-gray: rgb(56, 56, 56);
+}
+
+.content {
+    background-color: var(--color-gray);
+    margin: var(--normal-margin);
+    padding: var(--normal-padding);
+    border-radius: var(--normal-radius);
+    font-size: var(--text-size);
+    justify-self: center;
+    max-width: 95vw;
+    max-height: 98dvh;
+    /* a {
+        text-decoration: var(--secondary-color);
+        color: var(--primary-color);
+        text-decoration-thickness: 2px;
+        text-decoration-line: underline;
+    } */
+}
+
+img {
+    border-radius: var(--image-radius);
+}
+
+.profile-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    vertical-align: middle;
+}
+.profile-name {
+    font-weight: 425;
+    font-size: 28px;
+    vertical-align: top;
+}
+.profile-id {
+    font-size: 16px;
+    color:gray;
+}
+
+.mastodon {
+    border-color: #6364ff;
+}
+
+.social-link {
+    border-radius: 10px;
+    border-width: 3px;
+    border-style: solid;
+    padding: 5px;
+    text-decoration: none;
+
+
+    img {
+        width: 20px;
+        height: 20px;
+    }
+    p,
+    a,
+    span {
+        font-size: 20px;
+        color: var(--primary-color);
+
+    }
+}
