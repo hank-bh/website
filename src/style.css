@@ -4,6 +4,7 @@
     background-color: var(--background);
     color: var(--text-color);
     font-size: var(--text-size);
+    color-scheme: dark;
     /* 變數 */
     --primary-color: cornflowerblue;
     --primary-text-color: steelblue;
@@ -65,32 +66,39 @@ img {
     border-color: rgb(15, 115, 255);
 }
 
+.matrix {
+    border-color: rgba(0, 0, 0, 0.9);
+}
+
 .social-link {
     border-radius: 16px;
     border-width: 3px;
     border-style: solid;
     padding: 5px;
+    text-decoration: none;
 
     img,
     svg {
         width: 20px;
         height: 20px;
     }
-    span,
-    span:hover {
+    a,
+    span {
         font-size: 20px;
         color: var(--primary-color);
-        text-decoration-thickness: 0px;
-        text-decoration-line: none;
-        text-decoration-color: transparent;
     }
+}
+
+a,
+span {
+    text-decoration: none;
 }
 
 /* 社群識別 */
 .social-iden {
-    size: 0px;
+    width: 0px;
+    height: 0px;
     font-size: 0px;
-    color: transparent;
     visibility: hidden;
 }
 
